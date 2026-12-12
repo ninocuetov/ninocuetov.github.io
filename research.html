@@ -45,6 +45,37 @@ select{max-width:100%}
 .dark .trial-note{color:#d5e7dc}.research-link{font-weight:700;color:var(--green)}
 #experiment .arms{font-size:13px}.controls select{cursor:pointer}
 @media(max-width:540px){.wrap nav{display:flex;justify-content:flex-start;gap:9px 17px;flex-wrap:wrap}nav a{padding:4px 0}.hero aside a{margin-right:12px}#experiment .arms{display:grid;grid-template-columns:1fr 1fr}.hero h1{font-size:40px}}
+.home-hero{padding:41px 0 32px;grid-template-columns:1fr 1.08fr;gap:5%}
+.home-hero p{font-size:17px;line-height:1.48;color:var(--ink)}
+.home-hero p+p{margin-top:10px;color:var(--muted)}
+.home-hero aside a{margin:13px 14px 0 0}
+.experience{border-top:1px solid #cdd8d1;padding:22px 0 0;margin:0 0 28px}
+.experience h2{font:bold 12px/1.5 'Courier New',monospace;letter-spacing:.07em;text-transform:uppercase;color:var(--green);margin:0 0 14px}
+.figures{display:grid;grid-template-columns:1fr 1fr 1fr;gap:22px;margin:0}
+.figures div+div{border-left:1px solid #cdd8d1;padding-left:25px}
+.figures dt{font:normal clamp(31px,3.2vw,43px)/1.08 Georgia,serif;letter-spacing:-.035em}
+.figures dd{margin:7px 0 0;font-size:15px;line-height:1.4;color:var(--muted);max-width:34ch}
+.context{margin-top:22px;padding:12px 16px;background:#e7efe4;border-left:3px solid #0b6a5c;font-size:14px;line-height:1.4}
+.bio .eyebrow+h2{margin:10px 0 16px}
+.bio p{font-size:15px}
+.bio h3{margin-bottom:7px}
+.bio p+h3{margin-top:20px}
+@media(max-width:850px){.home-hero{grid-template-columns:1fr;gap:20px;padding:30px 9px}.figures{gap:10px}.figures div+div{padding-left:12px}.figures dt{font-size:29px}.figures dd{font-size:14px}.experience{padding:18px 9px 0}}
+@media(max-width:600px){.figures{grid-template-columns:1fr;gap:12px}.figures div{display:grid;grid-template-columns:112px 1fr;align-items:center;gap:12px}.figures div+div{padding:12px 0 0;border-left:0;border-top:1px solid #dbe2d9}.figures dt{font-size:25px}.figures dd{margin:0;font-size:14px}.context{margin-top:16px}.home-hero p{font-size:16px}.home-hero aside a{margin-right:11px}}
+@media(max-width:540px){
+ header{position:relative;padding:16px 8px;gap:11px}
+ header .logo{font-size:14px}
+ header .seal{height:34px;width:34px;font-size:15px}
+ header .wrap nav,header nav[aria-label="Portfolio"]{justify-content:space-between;gap:6px}
+ header nav[aria-label="Portfolio"] .research-link{position:absolute;right:8px;top:20px}
+ .figures div{grid-template-columns:125px 1fr}
+ .figures dt{font-size:23px;white-space:nowrap}
+}
+@media(max-width:365px){
+ header nav[aria-label="Portfolio"]{font-size:11px}
+ .figures div{grid-template-columns:108px 1fr}
+ .figures dt{font-size:20px}
+}
 
 article{padding:38px 36px;margin-bottom:24px;border:1px solid #d6ded8;border-radius:15px;background:#fffefa}
 article h2{max-width:860px}.study{display:grid;grid-template-columns:1.05fr 1fr;gap:5%;align-items:start}
@@ -52,7 +83,7 @@ article h3{font-size:14px;color:var(--green);margin-bottom:5px}
 article p+h3{margin-top:18px}
 .result{padding:25px;background:#eaf1e5;border-radius:10px}
 .result strong{font:normal 37px/1.1 Georgia;display:block;letter-spacing:-.035em;margin:6px 0 14px}
-.result p+p{margin-top:14px}.result .eyebrow{font-size:12px}
+.result h3{margin-top:15px}.result p+p{margin-top:14px}.result .eyebrow{font-size:12px}
 .result .track{background:#ccd9cd;height:13px;margin:14px 0}
 .sources{display:flex;flex-wrap:wrap;gap:10px 26px;border-top:1px solid #d6ded8;padding-top:20px;margin-top:23px;font-size:14px}
 .sources a{color:var(--green);font-weight:bold}
@@ -79,10 +110,10 @@ article p+h3{margin-top:18px}
 <p>We used financial institutions’ balance sheets broken down by industry. For each bank and industry, we compared the share of deposits held in dollars with the share of loans denominated in dollars.</p>
 <h3>Method</h3>
 <p>Borrowing patterns tend to persist. We used dynamic panel models to account for past borrowing in dollars when estimating the relationship between the two shares over time.</p>
-<h3>My role</h3><p>I co-authored <em>Do Industries Naturally Hedge?</em> with Jorge Pozo and presented the findings at the 14th Annual BCC Conference in 2026.</p></div>
+<h3>Research contribution</h3><p>I co-authored <em>Do Industries Naturally Hedge?</em> with Jorge Pozo and presented the findings at the 14th Annual BCC Conference in 2026.</p></div>
 <div class="result"><div class="eyebrow">Finding</div><strong>Dollar deposits and borrowing moved together.</strong>
 <p>The relationship was particularly strong in mining, fishing, agriculture and manufacturing. It persisted after accounting for earlier borrowing patterns.</p>
-<p><b>Why it matters.</b> Two industries with the same share of dollar loans may face different exchange-rate risks if one also holds more dollars.</p>
+<h3>Implications</h3><p>Two industries with the same share of dollar loans may face different exchange-rate risks if one also holds more dollars.</p>
 <p class="fine">The data support a pattern of partial hedging at the industry level. They cannot establish that the same firms hold the deposits and owe the loans.</p></div></div>
 <div class="sources"><a href="https://ideas.repec.org/p/rbp/wpaper/dt-2026-023.html">Working paper and abstract ↗</a>
 <a href="https://bccprogramme.org/conference/14th-annual-conference-resilience-of-the-financial-system-where-do-we-stand/">Conference program and presentation ↗</a></div>
@@ -94,11 +125,11 @@ article p+h3{margin-top:18px}
 <div class="study"><div>
 <h3>Data</h3><p>I analyzed millions of monthly loan records from Peru’s credit registry. The analysis connected individual loans to firms and their industries across the two phases of the program.</p>
 <h3>Method</h3><p>Using SQL and Python, I compared who received loans and how lending shifted by firm size, sector and program phase. Counting borrowers answers a different question from adding up the money lent.</p>
-<h3>My role</h3><p>I contributed to chapters 3–5, helped estimate the fiscal cost of defaults and wrote Box 10 on payments made under government guarantees.</p></div>
+<h3>Research contribution</h3><p>I contributed to chapters 3–5, helped estimate the fiscal cost of defaults and wrote Box 10 on payments made under government guarantees.</p></div>
 <div class="result"><div class="eyebrow">Share of firms reached</div><strong>96.3% were micro or small businesses.</strong>
 <div class="track" aria-hidden="true"><div class="fill" style="width:96.3%"></div></div>
 <p>The book reports 482,899 micro and small businesses among 501,637 firms that received financing.</p>
-<p><b>Why it matters.</b> A program can reach many small businesses even if larger firms receive much bigger loans. A review of how widely the program reached businesses should measure both the number of borrowers and the amount lent.</p>
+<h3>Implications</h3><p>Large loans to a few firms can account for a sizable share of spending. To assess how broadly the program reached businesses, I looked at both borrower counts and loan amounts.</p>
 <p class="fine">The percentage describes recipients. It does not measure their share of loan value or how many firms would have survived without the program.</p></div></div>
 <div class="sources"><a href="https://www.bcrp.gob.pe/docs/Publicaciones/libros/2025/reactiva-diseno-y-resultados.pdf#page=16">Read the book and contributor credits (PDF, Spanish) ↗</a>
 <span>See the introduction, printed pages 17–18, for program totals.</span></div>
